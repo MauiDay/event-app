@@ -1,0 +1,159 @@
+{
+  "sessions": [
+    {
+      "id": "1386024",
+      "title": "From MonoTouch to .NET MAUI: 15 Years, Countless Apps, One Platform — My Journey",
+      "description": "My first apps ran on an iPhone 4S, a Motorola Droid, and a Windows Phone 7. Today I ship several apps & updates a month. Devices, frameworks and tooling have all changed since then, but my love for .NET hasn't. Join me for a look back at how we got from Mono to Xamarin to .NET MAUI, how AI has changed the way we build apps, and where we go next. It's my story, and there's a good chance it's yours too.",
+      "startsAt": "2027-01-29T09:00:00",
+      "endsAt": "2027-01-29T09:45:00",
+      "isServiceSession": false,
+      "isPlenumSession": false,
+      "speakers": [
+        "2713b805-dd0a-4ef5-8822-dce6a1b78630"
+      ],
+      "categoryItems": [],
+      "questionAnswers": [],
+      "roomId": 94637,
+      "liveUrl": null,
+      "recordingUrl": null,
+      "status": "Accepted",
+      "isInformed": true,
+      "isConfirmed": false
+    },
+    {
+      "id": "1408568",
+      "title": "Three Phones, Four Runtimes, One Surprise: CoreCLR in a Production .NET MAUI App",
+      "description": "Mono is gone. In .NET 11 every .NET MAUI app runs on CoreCLR, whether you asked for it or not. What does that do to an app people use every day?\r\n\r\nWe migrated a production app and measured everything: startup, memory and size, on new phones and old ones, with ReadyToRun and with NativeAOT. Most results made us happy. One made us open the runtime source code.\r\n\r\nNo templates and no synthetic benchmarks: real numbers, the full method, and the checklist we wish we had before we started.",
+      "startsAt": "2027-01-29T09:45:00",
+      "endsAt": "2027-01-29T10:15:00",
+      "isServiceSession": false,
+      "isPlenumSession": false,
+      "speakers": [
+        "403a5ba3-d18d-4d10-9f42-0387d545f2fb"
+      ],
+      "categoryItems": [],
+      "questionAnswers": [],
+      "roomId": 94637,
+      "liveUrl": null,
+      "recordingUrl": null,
+      "status": "Accepted",
+      "isInformed": true,
+      "isConfirmed": true
+    },
+    {
+      "id": "1390080",
+      "title": "Building the Next Generation of Apps with .NET MAUI",
+      "description": ".NET MAUI continues to evolve as the modern .NET framework for building native, cross-platform apps. With .NET 11 hot off the press, this session looks at where .NET MAUI stands today, what is coming next, and how it fits into the future of mobile and desktop development.\r\n\r\nWe’ll explore the bigger themes shaping the platform: quality, performance, developer productivity, great native experiences, and the growing role of AI in how we build and use apps. Rather than focusing only on individual features, this session will connect the dots between the current state of .NET MAUI and the opportunities ahead.\r\n\r\nWhether you are building consumer apps, enterprise tools, internal productivity apps, or new AI-powered experiences, this session will show why .NET MAUI remains one of the best ways to turn ideas into native apps across platforms.",
+      "startsAt": "2027-01-29T13:30:00",
+      "endsAt": "2027-01-29T14:15:00",
+      "isServiceSession": false,
+      "isPlenumSession": false,
+      "speakers": [
+        "b5f674c8-199a-444d-bfaf-e8f8cd8a6248"
+      ],
+      "categoryItems": [],
+      "questionAnswers": [],
+      "roomId": 94637,
+      "liveUrl": null,
+      "recordingUrl": null,
+      "status": "Accepted",
+      "isInformed": true,
+      "isConfirmed": true
+    },
+    {
+      "id": "1406375",
+      "title": "Your phone as the key: Auth in 2027 with QR sign-in and passkeys",
+      "description": "Every business app needs to know who is using it. Sign-in sounds simple until you meet the details: system browser or embedded web view, redirect URIs, token refresh, and users who just want to stay signed in. Beyond your app, the world has moved on: your phone can be the key that signs in your smart TV, with no password typed on an on-screen keyboard with a remote.\r\n\r\nIn this session, we take a fresh look at .NET MAUI authentication. After the basics (code flow with PKCE, token storage), we turn the phone into the authorizer: a screen without a keyboard shows a QR code, you approve on your phone, and the screen is signed in. We see which identity providers support it, how to keep it from becoming a phishing tool, and take a short look at passkeys: what they are and where they fit.\r\n\r\nBy the end, you'll know how to how to implement good authentication in 2027, let a phone sign in a second screen, and what to watch out for when you ship it to real users.",
+      "startsAt": "2027-01-29T14:15:00",
+      "endsAt": "2027-01-29T14:45:00",
+      "isServiceSession": false,
+      "isPlenumSession": false,
+      "speakers": [
+        "df2bc5ca-5a6b-48a9-87ac-71c817d7b240"
+      ],
+      "categoryItems": [],
+      "questionAnswers": [],
+      "roomId": 94637,
+      "liveUrl": null,
+      "recordingUrl": null,
+      "status": "Accepted",
+      "isInformed": true,
+      "isConfirmed": true
+    }
+  ],
+  "speakers": [
+    {
+      "id": "403a5ba3-d18d-4d10-9f42-0387d545f2fb",
+      "firstName": "Dan Ciprian",
+      "lastName": "Ardelean",
+      "bio": "Dan is a senior developer focused on mobile development, .NET, and cross-platform solutions. A Microsoft MVP in Developer Technologies, he is a regular international speaker and trainer with many years of experience building and maintaining production mobile apps.",
+      "tagLine": "CEO of Mahiz Srl",
+      "profilePicture": "https://cdn.sessionize.com/image/e3f8-400o400o1-9gzKXWBmEEhyLFPckqUHYF.jpg",
+      "isTopSpeaker": false,
+      "links": [],
+      "sessions": [
+        1408568
+      ],
+      "fullName": "Dan Ciprian Ardelean",
+      "categoryItems": [],
+      "questionAnswers": []
+    },
+    {
+      "id": "b5f674c8-199a-444d-bfaf-e8f8cd8a6248",
+      "firstName": "Gerald",
+      "lastName": "Versluis",
+      "bio": "Meet Gerald Versluis, software engineer at Microsoft, who wields the power of .NET to conquer any project that comes his way. With a career spanning over a decade, he's tackled it all, from frontend to backend and everything in between, using .NET MAUI, Azure, ASP.NET, and all the other .NET goodies. And these days of course; AI and Copilot.\r\n\r\nBut it wasn't until he discovered the magic of Xamarin that he truly fell in love with mobile and cross-platform development, becoming an active community member and sharing his knowledge through writing, tweeting, and presentations. When he's not saving the world of software, you can find him on Twitter @jfversluis, blogging at https://blog.verslu.is, or making videos on his YouTube channel: https://youtube.com/GeraldVersluis.",
+      "tagLine": "Senior Software Engineer at Microsoft",
+      "profilePicture": "https://cdn.sessionize.com/image/5989-400o400o1-XJS9YW2CA9hpY1774t84Tx.png",
+      "isTopSpeaker": false,
+      "links": [],
+      "sessions": [
+        1390080
+      ],
+      "fullName": "Gerald Versluis",
+      "categoryItems": [],
+      "questionAnswers": []
+    },
+    {
+      "id": "2713b805-dd0a-4ef5-8822-dce6a1b78630",
+      "firstName": "James",
+      "lastName": "Montemagno",
+      "bio": "James Montemagno is a Principal Lead Program Manager for Developer Community at Microsoft. He has been a .NET developer since 2005 and has been crafting multi-platform apps for iOS, Android, Mac, and Windows since 2011 with Xamarin and now .NET MAUI. In his spare time, he is most likely cycling or guzzling gallons of coffee at a local coffee shop. He can be found on YouTube at https://youtube.com/@jamesmontemagno, blogs code regularly on his personal blog https://www.montemagno.com, and co-hosts the weekly development podcast Merge Conflict https://mergeconflict.fm.",
+      "tagLine": "Principal Program Manager - Developer Community, Microsoft",
+      "profilePicture": "https://cdn.sessionize.com/image/e283-400o400o1-05-dd0a-4ef5-8822-dce6a1b78630.0c04e90f-08e6-4d71-bbbf-2fa4a938c36a.jpg",
+      "isTopSpeaker": true,
+      "links": [],
+      "sessions": [
+        1386024
+      ],
+      "fullName": "James Montemagno",
+      "categoryItems": [],
+      "questionAnswers": []
+    },
+    {
+      "id": "df2bc5ca-5a6b-48a9-87ac-71c817d7b240",
+      "firstName": "Mark",
+      "lastName": "Allibone",
+      "bio": "Mark Allibone works at iDIP Solution in Switzerland, where his day job is industrial IoT (IIoT). He likes building apps with .NET, especially mobile apps that are pleasant to use, and is interested in .NET MAUI and mobile development. He writes about what he learns at mallibone.com and is a Microsoft MVP. You can find him on most platforms as mallibone.",
+      "tagLine": "Technical Lead at iDIP Solution, Microsoft MVP",
+      "profilePicture": "https://cdn.sessionize.com/image/ab07-400o400o1-ca-5a6b-48a9-87ac-71c817d7b240.41b186a0-9d62-449a-90de-a16a94894db1.jpg",
+      "isTopSpeaker": false,
+      "links": [],
+      "sessions": [
+        1406375
+      ],
+      "fullName": "Mark Allibone",
+      "categoryItems": [],
+      "questionAnswers": []
+    }
+  ],
+  "questions": [],
+  "categories": [],
+  "rooms": [
+    {
+      "id": 94637,
+      "name": "MAUI Day",
+      "sort": 0
+    }
+  ]
+}

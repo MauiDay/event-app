@@ -9,7 +9,7 @@ public sealed class TodayStateCalculatorTests
     private readonly EventTimeService _timeService = new();
 
     [Fact]
-    public void ExactStartMinuteIsLiveAndExactEndMinuteIsNot()
+    public void ExactEndMinuteTransitionsToTheNextSession()
     {
         var configuration = FixtureLoader.LoadEventConfiguration();
         var conference = new SessionizeMapper(_timeService).Map(
@@ -20,17 +20,16 @@ public sealed class TodayStateCalculatorTests
         var atStart = calculator.Calculate(
             configuration,
             conference,
-            new DateTimeOffset(2026, 10, 23, 7, 10, 0, TimeSpan.Zero));
+            new DateTimeOffset(2027, 1, 29, 9, 0, 0, TimeSpan.Zero));
         var atEnd = calculator.Calculate(
             configuration,
             conference,
-            new DateTimeOffset(2026, 10, 23, 8, 10, 0, TimeSpan.Zero));
+            new DateTimeOffset(2027, 1, 29, 9, 45, 0, TimeSpan.Zero));
 
         Assert.Equal(TodayPhase.Live, atStart.Phase);
-        Assert.Equal("1272305", atStart.CurrentSession?.Id);
-        Assert.Equal(TodayPhase.BetweenSessions, atEnd.Phase);
-        Assert.Null(atEnd.CurrentSession);
-        Assert.Equal("1279995", atEnd.NextSession?.Id);
+        Assert.Equal("1386024", atStart.CurrentSession?.Id);
+        Assert.Equal(TodayPhase.Live, atEnd.Phase);
+        Assert.Equal("1408568", atEnd.CurrentSession?.Id);
     }
 
     [Fact]
@@ -44,7 +43,7 @@ public sealed class TodayStateCalculatorTests
         var state = new TodayStateCalculator(_timeService).Calculate(
             configuration,
             conference,
-            new DateTimeOffset(2026, 10, 22, 21, 0, 0, TimeSpan.Zero));
+            new DateTimeOffset(2027, 1, 28, 21, 0, 0, TimeSpan.Zero));
 
         Assert.Equal(TodayPhase.PreEvent, state.Phase);
         Assert.True(state.TimeUntilEvent >= TimeSpan.Zero);
@@ -61,7 +60,7 @@ public sealed class TodayStateCalculatorTests
         var state = new TodayStateCalculator(_timeService).Calculate(
             configuration,
             conference,
-            new DateTimeOffset(2026, 10, 23, 16, 0, 0, TimeSpan.Zero));
+            new DateTimeOffset(2027, 1, 29, 16, 0, 0, TimeSpan.Zero));
 
         Assert.Equal(TodayPhase.PostEvent, state.Phase);
         Assert.Null(state.NextSession);

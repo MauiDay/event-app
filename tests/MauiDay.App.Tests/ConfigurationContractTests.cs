@@ -9,38 +9,38 @@ namespace MauiDay.App.Tests;
 public sealed class ConfigurationContractTests
 {
     [Fact]
-    public void BundledBootstrapSelectsCologne()
+    public void BundledBootstrapSelectsLondon()
     {
         var bootstrap = FixtureLoader.Load<AppBootstrap>("config/bootstrap.json");
 
         ConfigurationValidator.Validate(bootstrap);
 
-        Assert.Equal("cologne-2026", bootstrap.ActiveEventId);
+        Assert.Equal("london-2027", bootstrap.ActiveEventId);
         var descriptor = Assert.Single(bootstrap.Events);
         Assert.Equal(bootstrap.ActiveEventId, descriptor.Id);
     }
 
     [Fact]
-    public void BundledCologneConfigContainsExpectedSourceFacts()
+    public void BundledLondonConfigContainsExpectedSourceFacts()
     {
         var config = FixtureLoader.LoadEventConfiguration();
         var sessionize = FixtureLoader.LoadSessionizeData();
 
-        Assert.Equal("Cologne", config.City);
-        Assert.Equal("Cologne 2026", config.EditionLabel);
-        Assert.Equal("Germany", config.Country);
-        Assert.Equal(new DateOnly(2026, 10, 23), config.Date);
-        Assert.Equal("Europe/Berlin", config.TimeZone);
-        Assert.Equal("o0aj9rpg", config.Sessionize.EventId);
-        Assert.Equal(new Uri("https://sessionize.com/api/v2/o0aj9rpg/view/All"), config.Sessionize.AllDataUrl);
-        Assert.Equal(ScheduleStatus.Published, config.ScheduleStatus);
-        Assert.Equal("Microsoft, Cologne Office", config.Venue.Name);
-        Assert.Equal("Holzmarkt 2", config.Venue.AddressLine1);
-        Assert.Equal("50676", config.Venue.PostalCode);
+        Assert.Equal("London", config.City);
+        Assert.Equal("London 2027", config.EditionLabel);
+        Assert.Equal("United Kingdom", config.Country);
+        Assert.Equal(new DateOnly(2027, 1, 29), config.Date);
+        Assert.Equal("Europe/London", config.TimeZone);
+        Assert.Equal("llf9omzt", config.Sessionize.EventId);
+        Assert.Equal(new Uri("https://sessionize.com/api/v2/llf9omzt/view/All"), config.Sessionize.AllDataUrl);
+        Assert.Equal(ScheduleStatus.Preview, config.ScheduleStatus);
+        Assert.Equal("The Building Centre", config.Venue.Name);
+        Assert.Equal("26 Store St", config.Venue.AddressLine1);
+        Assert.Equal("WC1E 7BT", config.Venue.PostalCode);
         Assert.Equal(config.City, config.Venue.City);
         Assert.Equal(config.Country, config.Venue.Country);
         Assert.Equal(100, config.Venue.Capacity);
-        Assert.Equal(2, config.Partners.Count(partner => partner.Tier == PartnerTier.Sponsor));
+        Assert.Equal(0, config.Partners.Count(partner => partner.Tier == PartnerTier.Sponsor));
         Assert.Equal(4, config.Partners.Count(partner => partner.Tier == PartnerTier.Supporter));
         Assert.NotEmpty(sessionize.Sessions);
         Assert.NotEmpty(sessionize.Speakers);
@@ -51,7 +51,7 @@ public sealed class ConfigurationContractTests
     {
         var config = FixtureLoader.LoadEventConfiguration();
 
-        Assert.Equal("cologne26.png", config.Brand.BundledEditionBadge);
+        Assert.Equal("london2027.png", config.Brand.BundledEditionBadge);
         Assert.Equal(config.Brand.BundledEditionBadge, Path.GetFileName(config.Brand.EditionBadgeUrl.LocalPath));
         Assert.True(File.Exists(Path.Combine(
             AppContext.BaseDirectory, "images", config.Brand.BundledEditionBadge)));

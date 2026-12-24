@@ -1,33 +1,32 @@
 {
   "schemaVersion": 1,
-  "id": "cologne-2026",
-  "name": "MAUI Day Cologne",
-  "editionLabel": "Cologne 2026",
-  "city": "Cologne",
-  "country": "Germany",
-  "date": "2026-10-23",
-  "timeZone": "Europe/Berlin",
-  "scheduleStatus": "published",
+  "id": "london-2027",
+  "name": "MAUI Day London",
+  "editionLabel": "London 2027",
+  "city": "London",
+  "country": "United Kingdom",
+  "date": "2027-01-29",
+  "timeZone": "Europe/London",
+  "scheduleStatus": "preview",
   "sessionize": {
-    "eventId": "o0aj9rpg",
-    "allDataUrl": "https://sessionize.com/api/v2/o0aj9rpg/view/All",
-    "bundledDataAsset": "config/data/cologne-2026-sessionize-all.json"
+    "eventId": "llf9omzt",
+    "allDataUrl": "https://sessionize.com/api/v2/llf9omzt/view/All",
+    "bundledDataAsset": "config/data/london-2027-sessionize-all.json"
   },
   "venue": {
-    "name": "Microsoft, Cologne Office",
-    "addressLine1": "Holzmarkt 2",
-    "postalCode": "50676",
-    "city": "Cologne",
-    "country": "Germany",
+    "name": "The Building Centre",
+    "addressLine1": "26 Store St",
+    "postalCode": "WC1E 7BT",
+    "city": "London",
+    "country": "United Kingdom",
     "capacity": 100,
-    "arrivalNotes": "Doors open at 08:30.",
-    "transit": "Train station 15 min walk",
-    "parking": "Public parking nearby",
-    "mapsUrl": "https://maps.app.goo.gl/svuLsiq8zKZaVxY19"
+    "transit": "Goodge Street station 3 min walk",
+    "parking": "Public transport recommended",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Building+Centre%2C+26+Store+St%2C+London+WC1E+7BT"
   },
   "links": {
-    "website": "https://mauiday.net/cologne",
-    "tickets": "https://www.eventbrite.nl/e/net-maui-day-cologne-2026-tickets-1990687626278",
+    "website": "https://mauiday.net/london",
+    "tickets": "https://www.eventbrite.co.uk/e/net-maui-day-london-2027-tickets-2004841031494",
     "codeOfConduct": "https://mauiday.net/code-of-conduct",
     "privacy": "https://mauiday.net/privacy"
   },
@@ -57,18 +56,6 @@
   ],
   "partners": [
     {
-      "name": "Syncfusion",
-      "tier": "sponsor",
-      "logoUrl": "https://raw.githubusercontent.com/MauiDay/website/main/public/images/sponsors/syncfusion.png",
-      "websiteUrl": "https://syncfusion.com/"
-    },
-    {
-      "name": "Telerik",
-      "tier": "sponsor",
-      "logoUrl": "https://raw.githubusercontent.com/MauiDay/website/main/public/images/sponsors/progress.png",
-      "websiteUrl": "https://www.telerik.com/maui-ui"
-    },
-    {
       "name": "Microsoft",
       "tier": "supporter",
       "logoUrl": "https://raw.githubusercontent.com/MauiDay/website/main/public/images/sponsors/microsoft.png",
@@ -94,10 +81,10 @@
     }
   ],
   "brand": {
-    "editionBadgeUrl": "https://raw.githubusercontent.com/MauiDay/website/main/public/images/editions/cologne26.png",
-    "bundledEditionBadge": "cologne26.png",
+    "editionBadgeUrl": "https://raw.githubusercontent.com/MauiDay/website/main/public/images/editions/london2027.png",
+    "bundledEditionBadge": "london2027.png",
     "primaryColor": "#0B1D51",
-    "accentColor": "#9780E5"
+    "accentColor": "#F06DBB"
   },
   "sessionOverrides": {}
 }

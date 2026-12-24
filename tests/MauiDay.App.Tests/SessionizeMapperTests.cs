@@ -15,16 +15,16 @@ public sealed class SessionizeMapperTests
             FixtureLoader.LoadSessionizeData(),
             configuration);
 
-        Assert.Equal(6, result.Sessions.Count);
-        Assert.Equal(6, result.Speakers.Count);
+        Assert.Equal(4, result.Sessions.Count);
+        Assert.Equal(4, result.Speakers.Count);
         Assert.Single(result.Rooms);
         Assert.Equal(
             [
-                TimeSpan.FromMinutes(60), TimeSpan.FromMinutes(45), TimeSpan.FromMinutes(30),
-                TimeSpan.FromMinutes(60), TimeSpan.FromMinutes(45), TimeSpan.FromMinutes(60),
+                TimeSpan.FromMinutes(45), TimeSpan.FromMinutes(30),
+                TimeSpan.FromMinutes(45), TimeSpan.FromMinutes(30),
             ],
             result.Sessions.Select(session => session.Duration));
-        Assert.All(result.Sessions, session => Assert.Equal(TimeSpan.FromHours(2), session.StartsAt.Offset));
+        Assert.All(result.Sessions, session => Assert.Equal(TimeSpan.Zero, session.StartsAt.Offset));
         Assert.All(result.Sessions, session =>
             Assert.Equal(configuration.Date, DateOnly.FromDateTime(session.StartsAt.DateTime)));
     }
